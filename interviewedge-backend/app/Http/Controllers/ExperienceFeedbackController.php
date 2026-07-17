@@ -51,9 +51,4 @@ class ExperienceFeedbackController extends Controller
 
         return response()->json($feedback);
     }
-     public function xyz()
-     {
-        echo "test";
-     }
-    
 }
